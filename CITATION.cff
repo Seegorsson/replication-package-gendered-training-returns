@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Replication package for Gendered Returns to Further Training: Can Non-Formal Training Help Close the Gender Pay Gap?"
+type: software
+authors:
+  - family-names: Seegers
+    given-names: Marco
+  - family-names: Ehlert
+    given-names: Martin
+version: "1.0.0"
+license: MIT
+url: "https://github.com/Seegorsson/replication-package-gendered-training-returns"
